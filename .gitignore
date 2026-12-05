@@ -1,0 +1,4 @@
+*.vcd
+work.ghdl/
+*-obj*.cf
+/FPGA_BASYS3/vivado/
